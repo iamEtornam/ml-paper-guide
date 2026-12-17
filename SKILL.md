@@ -1,6 +1,7 @@
 ---
 name: ml-paper-guide
 description: Write, revise, audit and prepare machine learning research papers in LaTeX, and make their figures and tables, to the standards of Zhuang Liu's lab guides (Princeton) for writing and for figures. Covers paper structure, paragraph and abstract length, section titles, citations and .bib hygiene, language and tone, number precision, terminology consistency, appendix layout, matplotlib plots, diagrams, captions, figure placement, and the submission, arXiv, code release and dissemination checklists. Bundles a LaTeX and BibTeX checker and a matplotlib style helper. Use this whenever the user drafts, edits or reviews a conference or arXiv paper (NeurIPS, ICML, ICLR, CVPR, ACL and similar), asks whether a paper is ready to submit, asks for a figure, plot, diagram, teaser or table for a paper, shares a .tex or .bib file or an Overleaf project, or asks to fix citations or captions, even if they never name the guide. Not for course reports in APA style, blog posts, bios, slides or product dashboards.
+license: MIT
 ---
 
 # ML paper guide

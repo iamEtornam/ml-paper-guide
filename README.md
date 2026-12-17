@@ -169,4 +169,4 @@ The plot tests are skipped when matplotlib is not installed.
 
 The rules come from the two guides by Zhuang Liu linked at the top. Each guide says it is intended for his group members and that others are welcome to adopt or adapt it. Neither source repository has a license file. The reference files here restate the rules as of the source commits dated 16 December 2026, and the example images from the figure guide are not copied into this repository.
 
-No license has been chosen yet for the code and text in this repository.
+The code and text written for this repository are released under the [MIT License](LICENSE). That license covers this adaptation only. The underlying rules remain Zhuang Liu's work, so keep the attribution above when you reuse them.
